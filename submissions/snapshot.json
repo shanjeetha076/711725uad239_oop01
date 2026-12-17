@@ -3,16 +3,16 @@
   "content_id": "oop-python",
   "content_version": "1.0.0",
   "course_commit": "b16f5f599dca6e979ff3e2cce0c94661d670561f",
-  "generated_at": "2026-12-17T10:18:51Z",
+  "generated_at": "2026-12-17T10:19:36Z",
   "installation_id": "bd91f770-e780-47b8-a579-58dd2d8d41eb",
   "integrity_flags": [],
-  "log_head_hash": "a7e633dd72e5767bb548f1563abee397eec24aa4afe73dc3c5aa826b997870db",
-  "log_head_seq": 128,
-  "previous_commit": "d65f057810d1373ef42d867cf0ae993670a7bf30",
-  "previous_snapshot_hash": "fe4967be776dc4bf5593e68a14a20a3e27a410e14505b005e3b52bc817b6086f",
+  "log_head_hash": "15b56dcb991d94e9e77da2c522b3b8d0ce44277ec1a24698b1a4e717972488fe",
+  "log_head_seq": 129,
+  "previous_commit": "afe03fcd9aa3e3b68aa4b3862f706d811bb6da0d",
+  "previous_snapshot_hash": "47a9a3cd31b3e89d842cbebec3757524fb255a873a9bb853eba313a0f538c94a",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "bce9573c-806c-4ba5-b7e6-fcaac7ffe392",
+  "snapshot_id": "41041a96-4936-4787-b18f-55d064657a96",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -817,9 +817,12 @@
           },
           {
             "activity_id": "m6-traffic",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 2,
+              "score": 2
+            },
+            "passed": true
           },
           {
             "activity_id": "m6-version",
@@ -831,13 +834,13 @@
             "passed": true
           }
         ],
-        "activities_passed": 4,
+        "activities_passed": 5,
         "activities_total": 17,
         "best_assessment": null,
         "module_id": "m6-advanced"
       }
     ],
-    "xp_total": 427
+    "xp_total": 432
   },
   "work_files": [
     "work/m1-classes-objects/m1-bank-account.py",
@@ -860,6 +863,7 @@
     "work/m5-dunder-methods/m5-playlist.py",
     "work/m5-dunder-methods/m5-vector.py",
     "work/m6-advanced/m6-fix-default.py",
+    "work/m6-advanced/m6-traffic.py",
     "work/m6-advanced/m6-version.py"
   ]
 }
